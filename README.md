@@ -7,7 +7,7 @@
 <p align="center"><b>A character showcase for lines that refuse to sit still.</b></p>
 
 <p align="center">
-  <a href="SITE_LINK">Live site</a> ·
+  <a href="https://lineworkart.vercel.app/">Live site</a> ·
   <a href="https://www.linkedin.com/in/bedirhanelcik/">LinkedIn</a>
 </p>
 
