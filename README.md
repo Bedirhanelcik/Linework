@@ -1,62 +1,62 @@
 <p align="center">
-  <img src="favicon.svg" width="110" alt="Lino, Linework'ün sarı boya damlası maskotu">
+  <img src="favicon.svg" width="110" alt="Lino, the yellow paint drop mascot of Linework">
 </p>
 
 <h1 align="center">Linework</h1>
 
-<p align="center"><b>Yerinde durmayan çizgiler için bir karakter vitrini.</b></p>
+<p align="center"><b>A character showcase for lines that refuse to sit still.</b></p>
 
 <p align="center">
-  <a href="SITE_LINKI">Canlı site</a> ·
+  <a href="SITE_LINK">Live site</a> ·
   <a href="https://www.linkedin.com/in/bedirhanelcik/">LinkedIn</a>
 </p>
 
-![Linework açılış ekranı](docs/hero.png)
+![Linework opening screen](docs/hero.png)
 
-## Bu proje ne?
+## What is this?
 
-Linework, çizgi film karakterlerini sergileyen tek sayfalık, etkileşimli bir site. Alışılmış portfolyo kalıplarının dışına çıkan, farklı bir çalışma yapmak istedim: sayfa bir şablon gibi değil, canlanmış bir risograf posteri gibi davranıyor.
+Linework is an interactive single-page site that showcases cartoon characters. I wanted to make something different from the usual portfolio layout, so the page behaves less like a template and more like a risograph poster that came to life.
 
-Ultramarin mavi, güneş sarısı ve pembe; kalın siyah konturlar, iri harfler ve sürekli hafifçe titreyen çizgiler. Kaydırdıkça karakterler çiziliyor, boyalar akıyor, bölümler birbirinin içine dökülüyor.
+Ultramarine blue, sunny yellow and pink, with thick black outlines, oversized type and lines that never stop wobbling. As you scroll, characters get drawn, paint runs, and sections pour into each other.
 
-**Sitenin tasarımı ve içindeki tüm karakter tasarımları bana, Bedirhan Elçik'e aittir.**
+**The site design and all the character designs in it are my own work, by Bedirhan Elçik.**
 
-## Neler var?
+## What's inside?
 
-- **Lino:** Açılışta karşılayan sarı boya damlası. Gözleriyle fareyi takip eder, tıklayınca zıplar.
-- **Haftanın seçkisi:** Karakterler kaydırdıkça önce mavi kalemle çizilir, sonra mürekkeplenir ve renklenir.
-- **Tricks:** Yana kayan bölümde animasyon ilkeleri birer oyuna dönüşür: zıplayan top, kolları çekilebilen karakter, boyanabilen çiçek.
-- **Draw:** Çizdiğin çizgiler elle çizilmiş animasyon gibi titrer.
-- **Reel:** Siyah mürekkep ekranı kaplar ve tüm kadro bir film şeridinde akar.
-- **Submit:** Ziyaretçiler kendi karakterlerini görseliyle birlikte gönderebilir.
+- **Lino:** The yellow paint drop that greets you. Its eyes follow your pointer, and it jumps when you click it.
+- **This week's picks:** Characters are sketched in blue pencil, then inked and coloured as you scroll.
+- **Tricks:** A sideways section that turns animation principles into small games: a bouncing ball, a character with stretchy arms, a flower to colour in.
+- **Draw:** Whatever you draw wobbles like hand-drawn animation.
+- **Reel:** Black ink floods the screen and the whole cast rolls by on a film strip.
+- **Submit:** Visitors can send in their own character, artwork included.
 
 ![Linework footer](docs/footer.png)
 
-## Nasıl yapıldı?
+## How it's built
 
-Framework ve derleme adımı yok; her şey tek bir `index.html` içinde.
+No framework and no build step. The page lives in a single `index.html`.
 
-| Teknoloji | Kullanım |
+| Technology | Used for |
 | --- | --- |
-| HTML, CSS, JavaScript | Yapı, tasarım, oyunlar ve çizim alanı |
-| SVG | Karakterler, ikonlar ve titreyen çizgi filtresi |
-| three.js ve GLSL | Görsellerdeki WebGL bozulma efekti |
-| GSAP ve ScrollTrigger | Kaydırmaya bağlı animasyonlar |
-| Lenis | Yumuşak kaydırma |
-| FormSubmit | Form gönderimlerini e-postaya iletme |
+| HTML, CSS, JavaScript | Structure, design, games and the drawing pad |
+| SVG | Characters, icons and the wobbly line filter |
+| three.js and GLSL | WebGL image distortion |
+| GSAP and ScrollTrigger | Scroll-driven animation |
+| Lenis | Smooth scrolling |
+| FormSubmit | Delivering form submissions by email |
 
-Fontlar: Dela Gothic One ve Familjen Grotesk. Hareket azaltma tercihi (`prefers-reduced-motion`) desteklenir.
+Fonts: Dela Gothic One and Familjen Grotesk. The site respects the `prefers-reduced-motion` setting.
 
-## Yerelde çalıştırma
+## Run it locally
 
-`index.html` dosyasını tarayıcıda aç. Gönderim formunu denemek için sayfayı bir sunucudan açman gerekir:
+Open `index.html` in a browser. To try the submission form, serve the page instead:
 
 ```
 npx serve
 ```
 
-Kütüphaneler ve fontlar CDN'den geldiği için internet bağlantısı gerekir.
+Libraries and fonts load from CDNs, so you need an internet connection.
 
-## Haklar
+## Rights
 
-© 2026 Bedirhan Elçik. Tüm hakları saklıdır. Tasarımlar ve karakterler izinsiz kullanılamaz.
+© 2026 Bedirhan Elçik. All rights reserved. The designs and characters may not be used without permission.
